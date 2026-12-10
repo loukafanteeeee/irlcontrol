@@ -1,0 +1,24 @@
+{
+  "name": "irlcontrol-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IRLControl — self-hosted streaming control panel (Node.js/Express port for Vercel)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "node local-dev.js",
+    "fake-obs": "node tools/fake-obs.js",
+    "test-obs": "node tools/test-obs.js",
+    "test-snmp": "node tools/test-snmp.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "fast-xml-parser": "^4.5.1",
+    "multer": "^2.0.2",
+    "mysql2": "^3.11.5"
+  }
+}

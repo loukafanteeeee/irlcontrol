@@ -1,0 +1,16 @@
+# IRLControl front controller (Apache).
+# Document root should point at this directory. For shared hosting where the
+# parent directory is the doc root, see the root .htaccess instead.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ index.php [QSA,L]
+</IfModule>
+
+# Never serve secrets
+<FilesMatch "\.(sql|md|example\.php)$|^(config\.php)$">
+  Require all denied
+</FilesMatch>
+
+Options -Indexes

@@ -1,0 +1,18 @@
+# secrets & environment-specific config (NEVER commit)
+config.php
+config.infinityfree.php
+.env
+.env.local
+data/
+node_modules/
+
+# CLI / build state
+.vercel/
+
+# logs & local test artifacts
+*.log
+cookies.txt
+csrf.txt
+diag.txt
+st.txt
+resp.html

@@ -1,0 +1,12 @@
+{
+  "name": "irl-fake-obs",
+  "version": "1.0.0",
+  "description": "Complete fake obs-websocket 5.x server for testing the IRLControl panel locally",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

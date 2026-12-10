@@ -1,0 +1,15 @@
+# If the whole repo (not just public/) is exposed on a shared host,
+# route everything into public/ and deny access to the rest.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^$ public/ [L]
+  RewriteRule (.*) public/$1 [L]
+</IfModule>
+
+# Block direct access to application internals
+<FilesMatch "^(config\.php|config\.example\.php)$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_authz_core.c>
+  RedirectMatch 403 /(src|templates|sql|data)/
+</IfModule>

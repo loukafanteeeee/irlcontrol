@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/index.php": { "runtime": "vercel-php@0.8.0" }
+  },
+  "routes": [
+    { "src": "/assets/(.*)", "dest": "/public/assets/$1" },
+    { "src": "/favicon.svg", "dest": "/public/assets/favicon.svg" },
+    { "src": "/(.*)", "dest": "/api/index.php" }
+  ]
+}

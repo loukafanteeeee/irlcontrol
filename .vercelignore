@@ -1,0 +1,7 @@
+data/
+tools/
+node_modules/
+*.log
+config.php
+config.infinityfree.php
+.git/
